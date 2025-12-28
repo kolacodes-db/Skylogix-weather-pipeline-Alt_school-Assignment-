@@ -1,0 +1,12 @@
+apache-airflow
+psycopg2-binary
+pymongo
+requests
+python-dotenv
+pandas
+fastapi
+uvicorn
+asyncio
+sqlalchemy
+psycopg2
+boto3
